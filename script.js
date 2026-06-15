@@ -1,5 +1,152 @@
 const projects = {
 
+     clientsync:{
+
+title:"ClientSync Pro CRM",
+
+description:`
+
+<h3>Project Overview</h3>
+<p>
+ClientSync Pro CRM is a customer relationship management
+application designed to manage clients, documents, tickets,
+reports, notifications and business workflows efficiently.
+</p>
+
+<h3>Objective</h3>
+<ul>
+<li>Manage customer information in a centralized system.</li>
+<li>Improve client communication and tracking.</li>
+<li>Maintain documents with version control.</li>
+<li>Provide analytics and reporting dashboards.</li>
+<li>Streamline business operations.</li>
+
+</ul>
+<h3>Technologies Used</h3>
+<ul>
+<li>React JS</li>
+<li>JavaScript ES6+</li>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>Bootstrap / Tailwind CSS</li>
+<li>React Router</li>
+<li>REST API Integration</li>
+<li>Git & GitHub</li>
+</ul>
+
+<h3>Modules Developed</h3>
+<ul>
+
+<li>
+Document Repository Management
+</li>
+<li>File Upload System</li>
+<li>
+Document Version Control
+</li>
+
+<li>
+Ticket Management System
+</li>
+
+<li>
+Ticket Dashboard
+</li>
+
+<li>
+Reports & Analytics Dashboard
+</li>
+
+<li>
+Charts and Data Visualization
+</li>
+
+<li>
+Notification Center
+</li>
+
+</ul>
+
+
+<h3>Key Features</h3>
+
+<ul>
+
+<li>
+Responsive user interface for desktop and mobile.
+</li>
+
+<li>
+Interactive dashboard with analytics.
+</li>
+
+<li>
+Client and ticket tracking.
+</li>
+
+<li>
+Document organization and management.
+</li>
+
+<li>
+Modern component-based React architecture.
+</li>
+
+</ul>
+
+
+<h3>My Role</h3>
+
+<p>
+
+Frontend Developer
+
+</p>
+
+<ul>
+
+<li>
+Designed responsive UI screens.
+</li>
+
+<li>
+Developed reusable React components.
+</li>
+
+<li>
+Created document management UI.
+</li>
+
+<li>
+Built ticket management interface.
+</li>
+
+<li>
+Implemented dashboard layouts and charts.
+</li>
+
+<li>
+Performed UI testing and bug fixing.
+</li>
+
+</ul>
+
+
+<h3>Project Outcome</h3>
+
+<p>
+
+ClientSync Pro CRM provides an organized platform
+for managing customers, documents and business
+operations with an efficient and user-friendly interface.
+
+</p>
+
+
+`
+
+},
+
 blind:{
 
 title:"Smart Blind Stick",
