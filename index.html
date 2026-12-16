@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shivanand Naganuri Portfolio</title>
+<meta name="description" content="Portfolio of Shivanand Naganuri, Java and frontend developer.">
 
 <link rel="stylesheet" href="style.css">
 
@@ -14,146 +15,219 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 <body>
 
 <nav class="navbar">
-    
-    <div class="logo">Shivanand</div>
-    <div class="menu-toggle" id="menu-toggle">
-        ☰
-    </div>
-    
+    <a class="logo" href="#home" aria-label="Shivanand Naganuri home">SN<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
     <ul class="nav-links" id="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#internships">Internships</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certificates">Certificates</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li class="nav-cta"><a href="#contact">Let's talk <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></li>
     </ul>
 
 </nav>
 
 <section id="home" class="hero">
-    
     <div class="hero-content">
-        <img src="shivanand.png" class="profile-pic">
-        <h1>Shivanand Naganuri</h1>
-        <h2>Python Developer</h2>
-        <p>
-            Electronics & Communication Engineer passionate about
-            Python Development, IoT, VLSI and innovative solutions.
-        </p>
-        
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">
-                View Projects
-            </a>
-            
-            <a href="resume.pdf" download class="btn">
-                Download Resume
-            </a>
+        <div class="hero-copy">
+            <p class="hero-eyebrow"><span></span> JAVA & FRONTEND DEVELOPER</p>
+            <h1>Thoughtful code.<br><span>Clear experiences.</span></h1>
+            <p class="hero-intro">
+                I'm Shivanand Naganuri, an Electronics & Communication Engineer
+                building responsive web interfaces and practical applications.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    Explore my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+                <a href="Shivanand_Naganuri_Java_Frontend_Developer_Resume.pdf" download class="btn btn-secondary">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i> Download resume
+                </a>
+            </div>
+            <div class="hero-stack" aria-label="Core skills">
+                <span>Java</span><span>React.js</span><span>JavaScript</span><span>SQL</span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="portrait-orbit"></div>
+            <div class="portrait-frame">
+                <img src="shivanand.png" class="profile-pic" alt="Shivanand Naganuri">
+            </div>
+            <div class="hero-note">
+                <span class="hero-note-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                <span><strong>Frontend developer</strong><small>Interfaces built with care</small></span>
+            </div>
+            <span class="hero-coordinate">BENGALURU, INDIA <i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
         </div>
     </div>
-
 </section>
 
 <section id="about" class="section">
-    <h2>About Me</h2>
+    <div class="section-heading">
+        <span class="section-kicker">A LITTLE ABOUT ME</span>
+        <h2>Curiosity meets craft.</h2>
+    </div>
     <div class="card">
         <p>
             I am an Electronics and Communication Engineering graduate
-            from KLS Gogte Institute of Technology, Belagavi.
-            I possess strong knowledge in Python Programming,
-            OOP Concepts, VLSI Design, CMOS Layout and IoT.
+            with hands-on experience building responsive web interfaces
+            and practical web applications. I am familiar with Java,
+            HTML, CSS, JavaScript, React.js, basic REST API integration,
+            SQL and database operations. I am interested in growing into
+            full-stack development.
         </p>
     </div>
 
 </section>
 
 <section id="skills" class="section">
-    <h2>Technical Skills</h2>
+    <div class="section-heading">
+        <span class="section-kicker">MY TOOLKIT</span>
+        <h2>Tools I work with.</h2>
+    </div>
     <div class="skills">
-        <span>Python</span>
-        <span>OOP Concepts</span>
-        <span>VLSI</span>
-        <span>Cadence</span>
-        <span>VS Code</span>
-        <span>Machine Learning</span>
-        <span>IoT</span>
-        <span>CMOS Layout</span>
+        <span class="skill"><i class="fa-brands fa-java" aria-hidden="true"></i>Java</span>
+        <span class="skill"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML</span>
+        <span class="skill"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS</span>
+        <span class="skill"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
+        <span class="skill"><i class="fa-brands fa-react" aria-hidden="true"></i>React.js</span>
+        <span class="skill"><i class="fa-solid fa-plug" aria-hidden="true"></i>REST APIs</span>
+        <span class="skill"><i class="fa-solid fa-database" aria-hidden="true"></i>SQL</span>
+        <span class="skill"><i class="fa-solid fa-code" aria-hidden="true"></i>VS Code</span>
+        <span class="skill"><i class="fa-brands fa-git-alt" aria-hidden="true"></i>Git</span>
+        <span class="skill"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Postman</span>
     </div>
 
 </section>
 
 <section id="education" class="section">
-    <h2>Education</h2>
+    <div class="section-heading">
+        <span class="section-kicker">THE FOUNDATION</span>
+        <h2>Education.</h2>
+    </div>
     <div class="card">
-        <h3>BE - Electronics & Communication</h3>
-        <p>KLS Gogte Institute of Technology</p>
-        <p>CGPA : 7.75</p>
+        <h3>Bachelor of Engineering - Electronics & Communication</h3>
+        <p>KLS Gogte Institute of Technology, Belagavi</p>
+        <p>2021 - 2024 | CGPA: 7.75</p>
     </div>
     
     <div class="card">
-        <h3>Diploma</h3>
-        <p>Government Polytechnic Belagavi</p>
-        <p>73.40%</p>
-    </div>
-    
-    <div class="card">
-        <h3>SSLC</h3>
-        <p>88.64%</p>
+        <h3>Diploma in Electronics & Communication Engineering</h3>
+        <p>Government Polytechnic, Belagavi</p>
+        <p>2018 - 2021 | First Class with Distinction</p>
     </div>
 
 </section>
 
-<section id="internships" class="section">
-    <h2>Internships</h2>
+<section id="experience" class="section">
+    <div class="section-heading">
+        <span class="section-kicker">HANDS-ON LEARNING</span>
+        <h2>Experience.</h2>
+    </div>
     <div class="card">
-        <h3>Internet Of Things</h3>
-        <p>2020 Internship</p>
+        <h3>Internship Trainee - IoT & IIoT</h3>
+        <p>Comedkares | Aug 2024 - Sep 2024 | Belagavi, Karnataka</p>
+        <p>Sensor interfacing, data acquisition, real-time monitoring,
+        testing, debugging and system integration.</p>
     </div>
     
     <div class="card">
-        <h3>IoT & IIoT</h3>
-        <p>2024 Internship</p>
+        <h3>Internship Trainee - IoT & Embedded Systems</h3>
+        <p>Cubiccode Digital Media LLP | Sep 2021 - Oct 2021 | Belagavi, Karnataka</p>
+        <p>IoT prototypes using NodeMCU and Arduino IDE, sensor interfacing,
+        data collection and Wi-Fi device connectivity.</p>
     </div>
 
+</section>
+
+<section id="certificates" class="section">
+    <div class="section-heading">
+        <span class="section-kicker">MILESTONES</span>
+        <h2>Certificates & awards.</h2>
+    </div>
+    <div class="card">
+        <h3>Internet of Things (IoT) Certification</h3>
+        <p>April 2024</p>
+    </div>
+    <div class="card">
+        <h3>SRISHTI 2024 - State Level Project Exhibition & Competition</h3>
+    </div>
+    <div class="card">
+        <h3>Project Expo 2024 - Best Societal Project Award</h3>
+    </div>
 </section>
 
 <section id="projects" class="section">
-    <h2>Projects</h2>
-    
+    <div class="section-heading">
+        <span class="section-kicker">SELECTED WORK</span>
+        <h2>Projects with purpose.</h2>
+        <p>A few things I've designed, built, and contributed to.</p>
+    </div>
     <div class="project-grid">
-        <div class="project-card"
-            onclick="openProject('blind')">
-        
-            <img src="imagesblindstick.jpg">
-            <h3>Smart Blind Stick</h3>
-        </div>
-    
-        <div class="project-card"
-            onclick="openProject('solar')">
-    
-            <img src="imagespowerbank.jpg">
-            <h3>Solar Power Bank</h3>
-        </div>
+        <button type="button" class="project-card" data-project="clientsync" aria-label="View ClientSync Pro project">
+            <img src="images/projects/clientsync.svg" alt="Illustrated ClientSync project dashboard" loading="lazy">
+            <div class="project-card-content">
+                <span class="project-type">CRM · Dashboard</span>
+                <h3>ClientSync Pro</h3>
+                <p>Client project monitoring and compliance CRM interfaces.</p>
+                <span class="project-link">Explore project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+        </button>
 
-        <div class="project-card"
-            onclick="openProject('vending')">
-            <img src="imagesvendingmachine.jpg">
-            <h3>Reverse Vending Machine</h3>
-        </div>
-        <div class="project-card"
-            onclick="openProject('clientsync')">
-            <img src="clientsync.jpg">
-            <h3>ClientSync Pro CRM</h3>
-        </div>
+        <button type="button" class="project-card" data-project="onboarding" aria-label="View Employee Onboarding Management System project">
+            <img src="images/projects/onboarding.svg" alt="Illustrated employee onboarding interface" loading="lazy">
+            <div class="project-card-content">
+                <span class="project-type">HR · Workflow</span>
+                <h3>Employee Onboarding Management System</h3>
+                <p>Employee records and onboarding workflow interface.</p>
+                <span class="project-link">Explore project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+        </button>
+
+        <button type="button" class="project-card" data-project="wedding" aria-label="View Wedding Card Website Design project">
+            <img src="images/projects/wedding.svg" alt="Illustrated wedding invitation website design" loading="lazy">
+            <div class="project-card-content">
+                <span class="project-type">Web design · Responsive</span>
+                <h3>Wedding Card Website Design</h3>
+                <p>A personal invitation website with event details and simple navigation.</p>
+                <span class="project-link">Explore project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+        </button>
+
+        <button type="button" class="project-card" data-project="ecommerce" aria-label="View E-commerce Data Management project">
+            <img src="images/projects/ecommerce.svg" alt="Illustrated e-commerce product management dashboard" loading="lazy">
+            <div class="project-card-content">
+                <span class="project-type">E-commerce · Data</span>
+                <h3>E-commerce Data Management</h3>
+                <p>Structured product information, record updates and data handling.</p>
+                <span class="project-link">Explore project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+        </button>
+
+        <button type="button" class="project-card" data-project="vending" aria-label="View Reverse Vending Machine project">
+            <img src="images/projects/vending.svg" alt="Illustrated reverse vending machine sorting recyclable materials" loading="lazy">
+            <div class="project-card-content">
+                <span class="project-type">IoT · Sustainability</span>
+                <h3>Reverse Vending Machine</h3>
+                <p>An automated concept for collecting and segregating recyclable waste.</p>
+                <span class="project-link">Explore project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+        </button>
 
     </div>
 
 </section>
 
 <section id="contact" class="section">
-    <h2>Contact</h2>
+    <div class="section-heading">
+        <span class="section-kicker">HAVE A PROJECT IN MIND?</span>
+        <h2>Let's connect.</h2>
+    </div>
     <div class="card">
         <p>
             <i class="fa-solid fa-envelope"></i>
@@ -164,14 +238,32 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
             <i class="fa-solid fa-phone"></i>
             +91 9845512948
         </p>
+
+        <p>
+            <i class="fa-solid fa-location-dot"></i>
+            Bengaluru, India
+        </p>
+
+        <p>
+            <i class="fa-solid fa-globe"></i>
+            <a href="https://portfolio-website-seven-livid-37.vercel.app/" target="_blank" rel="noopener">
+                Portfolio Website
+            </a>
+        </p>
     </div>
 
 </section>
 
-<div id="projectModal" class="modal">
+<footer class="site-footer">
+    <a class="logo" href="#home" aria-label="Back to home">SN<span>.</span></a>
+    <p>© <span id="current-year"></span> Shivanand Naganuri</p>
+    <a class="back-to-top" href="#home">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+</footer>
+
+<div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="projectTitle">
     <div class="modal-content">
-        <span class="close"
-        onclick="closeProject()">&times;</span>
+        <button type="button" class="close" aria-label="Close project details"
+        onclick="closeProject()">&times;</button>
         <h2 id="projectTitle"></h2>
         <p id="projectDescription"></p>
     </div>

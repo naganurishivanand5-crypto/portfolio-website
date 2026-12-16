@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="20" x2="1077" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18344B"/><stop offset="1" stop-color="#10202F"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F0FDFA"/><stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="1018" cy="108" r="177" fill="#14B8A6" opacity=".14"/>
+  <rect x="125" y="85" width="950" height="550" rx="24" fill="#F8FAFC"/>
+  <rect x="125" y="85" width="950" height="62" rx="24" fill="#fff"/>
+  <path d="M125 123v-14c0-13.255 10.745-24 24-24h902c13.255 0 24 10.745 24 24v14H125Z" fill="#fff"/>
+  <rect x="155" y="104" width="24" height="24" rx="7" fill="#0F766E"/>
+  <path d="M161 111h12m-12 5h12m-12 5h8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="190" y="121" fill="#0F172A" font-family="Arial,sans-serif" font-size="15" font-weight="700">onboard</text>
+  <rect x="885" y="104" width="140" height="25" rx="12" fill="#F1F5F9"/>
+  <circle cx="902" cy="116.5" r="7" fill="#99F6E4"/>
+  <text x="916" y="121" fill="#475569" font-family="Arial,sans-serif" font-size="10">People team</text>
+  <rect x="125" y="147" width="950" height="488" fill="url(#panel)"/>
+  <text x="184" y="210" fill="#0F172A" font-family="Arial,sans-serif" font-size="28" font-weight="700">A warm welcome starts here.</text>
+  <text x="184" y="238" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Your onboarding journey, clearly organized from day one.</text>
+  <rect x="184" y="270" width="557" height="302" rx="18" fill="#fff"/>
+  <text x="216" y="310" fill="#0F172A" font-family="Arial,sans-serif" font-size="16" font-weight="700">Your information</text>
+  <text x="216" y="344" fill="#475569" font-family="Arial,sans-serif" font-size="10" font-weight="700">FULL NAME</text>
+  <rect x="216" y="354" width="233" height="42" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="231" y="380" fill="#334155" font-family="Arial,sans-serif" font-size="12">Alex Morgan</text>
+  <text x="470" y="344" fill="#475569" font-family="Arial,sans-serif" font-size="10" font-weight="700">WORK EMAIL</text>
+  <rect x="470" y="354" width="239" height="42" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="485" y="380" fill="#334155" font-family="Arial,sans-serif" font-size="12">alex@company.com</text>
+  <text x="216" y="425" fill="#475569" font-family="Arial,sans-serif" font-size="10" font-weight="700">START DATE</text>
+  <rect x="216" y="435" width="233" height="42" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="231" y="461" fill="#334155" font-family="Arial,sans-serif" font-size="12">Monday, September 16</text>
+  <text x="470" y="425" fill="#475569" font-family="Arial,sans-serif" font-size="10" font-weight="700">TEAM</text>
+  <rect x="470" y="435" width="239" height="42" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="485" y="461" fill="#334155" font-family="Arial,sans-serif" font-size="12">Product design</text>
+  <rect x="216" y="503" width="145" height="42" rx="9" fill="#0F766E"/>
+  <text x="242" y="529" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">Save details</text>
+  <rect x="765" y="270" width="252" height="302" rx="18" fill="#fff"/>
+  <text x="791" y="310" fill="#0F172A" font-family="Arial,sans-serif" font-size="15" font-weight="700">Getting started</text>
+  <path d="M806 352v145" stroke="#CCFBF1" stroke-width="3"/>
+  <circle cx="806" cy="356" r="11" fill="#0F766E"/><path d="m801 356 3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="831" y="353" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">Personal details</text>
+  <text x="831" y="369" fill="#0F766E" font-family="Arial,sans-serif" font-size="9">Completed</text>
+  <circle cx="806" cy="416" r="11" fill="#0F766E"/><path d="m801 416 3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="831" y="413" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">Meet your team</text>
+  <text x="831" y="429" fill="#0F766E" font-family="Arial,sans-serif" font-size="9">Completed</text>
+  <circle cx="806" cy="476" r="11" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+  <text x="831" y="473" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">First week plan</text>
+  <text x="831" y="489" fill="#64748B" font-family="Arial,sans-serif" font-size="9">Up next</text>
+  <rect x="791" y="523" width="200" height="1" fill="#E2E8F0"/>
+  <text x="791" y="546" fill="#64748B" font-family="Arial,sans-serif" font-size="9">A simple, welcoming employee journey</text>
+</svg>

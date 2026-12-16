@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="1100" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122344"/><stop offset="1" stop-color="#0B1428"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#38BDF8" stop-opacity=".36"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="1025" cy="106" r="180" fill="#2563EB" opacity=".14"/>
+  <rect x="107" y="82" width="986" height="556" rx="24" fill="#F8FAFC"/>
+  <path d="M107 106c0-13.255 10.745-24 24-24h172v556H131c-13.255 0-24-10.745-24-24V106Z" fill="#111E35"/>
+  <rect x="138" y="113" width="27" height="27" rx="8" fill="#38BDF8"/>
+  <path d="M145 126h13m-6.5-6.5v13" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="176" y="133" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="17" font-weight="700">ClientSync</text>
+  <rect x="136" y="173" width="136" height="39" rx="10" fill="#1D3559"/>
+  <circle cx="154" cy="192" r="5" fill="#38BDF8"/>
+  <text x="168" y="197" fill="#E0F2FE" font-family="Arial,sans-serif" font-size="12">Overview</text>
+  <text x="168" y="246" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Projects</text>
+  <text x="168" y="289" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Documents</text>
+  <text x="168" y="332" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Tickets</text>
+  <text x="168" y="375" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Reports</text>
+  <circle cx="153" cy="241" r="5" fill="#64748B"/>
+  <circle cx="153" cy="284" r="5" fill="#64748B"/>
+  <circle cx="153" cy="327" r="5" fill="#64748B"/>
+  <circle cx="153" cy="370" r="5" fill="#64748B"/>
+  <text x="337" y="135" fill="#0F172A" font-family="Arial,sans-serif" font-size="21" font-weight="700">Project overview</text>
+  <text x="337" y="158" fill="#64748B" font-family="Arial,sans-serif" font-size="11">Workspace / Overview</text>
+  <rect x="926" y="106" width="126" height="34" rx="9" fill="#EFF6FF"/>
+  <circle cx="946" cy="123" r="5" fill="#22C55E"/>
+  <text x="959" y="127" fill="#334155" font-family="Arial,sans-serif" font-size="11">All projects</text>
+  <rect x="337" y="181" width="211" height="92" rx="13" fill="#F1F5F9"/>
+  <text x="357" y="207" fill="#64748B" font-family="Arial,sans-serif" font-size="11">Active projects</text>
+  <text x="357" y="246" fill="#0F172A" font-family="Arial,sans-serif" font-size="29" font-weight="700">08</text>
+  <rect x="563" y="181" width="211" height="92" rx="13" fill="#F1F5F9"/>
+  <text x="583" y="207" fill="#64748B" font-family="Arial,sans-serif" font-size="11">Open tickets</text>
+  <text x="583" y="246" fill="#0F172A" font-family="Arial,sans-serif" font-size="29" font-weight="700">12</text>
+  <rect x="789" y="181" width="263" height="92" rx="13" fill="#EFF6FF"/>
+  <text x="809" y="207" fill="#64748B" font-family="Arial,sans-serif" font-size="11">Documents reviewed</text>
+  <text x="809" y="246" fill="#0F172A" font-family="Arial,sans-serif" font-size="29" font-weight="700">86%</text>
+  <rect x="337" y="292" width="443" height="261" rx="14" fill="#fff" stroke="#E2E8F0"/>
+  <text x="357" y="322" fill="#0F172A" font-family="Arial,sans-serif" font-size="13" font-weight="700">Project activity</text>
+  <path d="M367 484h386M367 441h386M367 398h386M367 355h386" stroke="#E2E8F0"/>
+  <path d="M368 455c48-35 65-10 101-41 37-31 63 13 103-13 39-27 53 5 87-32 31-33 60 8 94-30v153H368V455Z" fill="url(#chart)"/>
+  <path d="M368 455c48-35 65-10 101-41 37-31 63 13 103-13 39-27 53 5 87-32 31-33 60 8 94-30" stroke="#0284C7" stroke-width="4" stroke-linecap="round"/>
+  <rect x="797" y="292" width="255" height="261" rx="14" fill="#fff" stroke="#E2E8F0"/>
+  <text x="817" y="322" fill="#0F172A" font-family="Arial,sans-serif" font-size="13" font-weight="700">Recent activity</text>
+  <circle cx="823" cy="363" r="12" fill="#DBEAFE"/><circle cx="823" cy="363" r="4" fill="#0284C7"/>
+  <text x="845" y="360" fill="#334155" font-family="Arial,sans-serif" font-size="10">Document reviewed</text>
+  <text x="845" y="376" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">Project Atlas · 2h ago</text>
+  <circle cx="823" cy="413" r="12" fill="#DCFCE7"/><path d="m819 413 3 3 6-7" stroke="#16A34A" stroke-width="2" stroke-linecap="round"/>
+  <text x="845" y="410" fill="#334155" font-family="Arial,sans-serif" font-size="10">Ticket resolved</text>
+  <text x="845" y="426" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">Website refresh · 4h ago</text>
+  <circle cx="823" cy="463" r="12" fill="#F3E8FF"/><path d="M819 463h8m-4-4v8" stroke="#9333EA" stroke-width="2" stroke-linecap="round"/>
+  <text x="845" y="460" fill="#334155" font-family="Arial,sans-serif" font-size="10">New project added</text>
+  <text x="845" y="476" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">Orion rollout · Yesterday</text>
+  <rect x="357" y="579" width="695" height="1" fill="#E2E8F0"/>
+  <text x="357" y="605" fill="#64748B" font-family="Arial,sans-serif" font-size="10">Designed for clear, connected project workflows</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="55" y1="10" x2="1150" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163552"/><stop offset="1" stop-color="#101A31"/>
+    </linearGradient>
+    <linearGradient id="product1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#E0F2FE"/><stop offset="1" stop-color="#BFDBFE"/>
+    </linearGradient>
+    <linearGradient id="product2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FCE7F3"/><stop offset="1" stop-color="#FBCFE8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="1015" cy="120" r="180" fill="#38BDF8" opacity=".12"/>
+  <rect x="115" y="78" width="970" height="564" rx="23" fill="#F8FAFC"/>
+  <path d="M115 101c0-12.703 10.297-23 23-23h924c12.703 0 23 10.297 23 23v48H115v-48Z" fill="#fff"/>
+  <rect x="145" y="101" width="22" height="22" rx="7" fill="#2563EB"/>
+  <path d="M151 108h10l-1 10h-8l-1-10Zm-2-3h14m-11 0 1-3h5l1 3" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="178" y="117" fill="#0F172A" font-family="Arial,sans-serif" font-size="14" font-weight="700">StoreDesk</text>
+  <rect x="405" y="98" width="290" height="29" rx="8" fill="#F1F5F9"/>
+  <circle cx="423" cy="112" r="5" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="m427 116 4 4" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="440" y="116" fill="#94A3B8" font-family="Arial,sans-serif" font-size="10">Search products...</text>
+  <circle cx="1003" cy="112" r="14" fill="#DBEAFE"/>
+  <text x="999" y="116" fill="#1D4ED8" font-family="Arial,sans-serif" font-size="10" font-weight="700">S</text>
+  <path d="M115 149h970" stroke="#E2E8F0"/>
+  <text x="153" y="194" fill="#0F172A" font-family="Arial,sans-serif" font-size="22" font-weight="700">Product catalog</text>
+  <text x="153" y="216" fill="#64748B" font-family="Arial,sans-serif" font-size="11">Keep your inventory organized and up to date.</text>
+  <rect x="900" y="174" width="151" height="36" rx="9" fill="#2563EB"/>
+  <path d="M921 192h13m-6.5-6.5v13" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="942" y="196" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700">Add product</text>
+  <rect x="153" y="244" width="894" height="64" rx="12" fill="#EFF6FF"/>
+  <text x="175" y="270" fill="#64748B" font-family="Arial,sans-serif" font-size="10">TOTAL PRODUCTS</text>
+  <text x="175" y="291" fill="#0F172A" font-family="Arial,sans-serif" font-size="20" font-weight="700">248</text>
+  <path d="M385 256v40" stroke="#DBEAFE"/>
+  <text x="410" y="270" fill="#64748B" font-family="Arial,sans-serif" font-size="10">IN STOCK</text>
+  <text x="410" y="291" fill="#0F172A" font-family="Arial,sans-serif" font-size="20" font-weight="700">231</text>
+  <path d="M603 256v40" stroke="#DBEAFE"/>
+  <text x="628" y="270" fill="#64748B" font-family="Arial,sans-serif" font-size="10">NEEDS ATTENTION</text>
+  <text x="628" y="291" fill="#B45309" font-family="Arial,sans-serif" font-size="20" font-weight="700">17</text>
+  <rect x="153" y="330" width="894" height="42" rx="7" fill="#F1F5F9"/>
+  <text x="175" y="356" fill="#64748B" font-family="Arial,sans-serif" font-size="10" font-weight="700">PRODUCT</text>
+  <text x="534" y="356" fill="#64748B" font-family="Arial,sans-serif" font-size="10" font-weight="700">CATEGORY</text>
+  <text x="711" y="356" fill="#64748B" font-family="Arial,sans-serif" font-size="10" font-weight="700">PRICE</text>
+  <text x="831" y="356" fill="#64748B" font-family="Arial,sans-serif" font-size="10" font-weight="700">STOCK</text>
+  <rect x="174" y="387" width="47" height="47" rx="9" fill="url(#product1)"/>
+  <path d="M188 401h18l-2 22h-14l-2-22Zm-2-5h22m-16 0 1-5h8l1 5" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+  <text x="236" y="408" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">Everyday bottle</text>
+  <text x="236" y="424" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">SKU-1048</text>
+  <text x="534" y="416" fill="#475569" font-family="Arial,sans-serif" font-size="10">Accessories</text>
+  <text x="711" y="416" fill="#334155" font-family="Arial,sans-serif" font-size="10">$24.00</text>
+  <rect x="831" y="399" width="70" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="846" y="414" fill="#15803D" font-family="Arial,sans-serif" font-size="9">In stock</text>
+  <path d="M174 447h852" stroke="#E2E8F0"/>
+  <rect x="174" y="460" width="47" height="47" rx="9" fill="url(#product2)"/>
+  <path d="M186 475h23l-2 24h-19l-2-24Zm4-4h15l-2-7h-11l-2 7Z" stroke="#DB2777" stroke-width="2" stroke-linejoin="round"/>
+  <text x="236" y="481" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">Canvas carryall</text>
+  <text x="236" y="497" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">SKU-1072</text>
+  <text x="534" y="489" fill="#475569" font-family="Arial,sans-serif" font-size="10">Bags</text>
+  <text x="711" y="489" fill="#334155" font-family="Arial,sans-serif" font-size="10">$38.50</text>
+  <rect x="831" y="472" width="70" height="22" rx="11" fill="#FEF3C7"/>
+  <text x="845" y="487" fill="#B45309" font-family="Arial,sans-serif" font-size="9">Low stock</text>
+  <path d="M174 520h852" stroke="#E2E8F0"/>
+  <rect x="174" y="533" width="47" height="47" rx="9" fill="#FEF3C7"/>
+  <circle cx="197.5" cy="556.5" r="12" stroke="#D97706" stroke-width="2"/>
+  <path d="M191 557h13m-6.5-6.5v13" stroke="#D97706" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="236" y="554" fill="#334155" font-family="Arial,sans-serif" font-size="11" font-weight="700">Desk organizer</text>
+  <text x="236" y="570" fill="#94A3B8" font-family="Arial,sans-serif" font-size="9">SKU-1114</text>
+  <text x="534" y="562" fill="#475569" font-family="Arial,sans-serif" font-size="10">Home</text>
+  <text x="711" y="562" fill="#334155" font-family="Arial,sans-serif" font-size="10">$19.00</text>
+  <rect x="831" y="545" width="70" height="22" rx="11" fill="#DCFCE7"/>
+  <text x="846" y="560" fill="#15803D" font-family="Arial,sans-serif" font-size="9">In stock</text>
+</svg>

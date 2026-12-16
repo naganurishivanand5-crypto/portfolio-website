@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="50" y1="10" x2="1100" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3D2434"/><stop offset="1" stop-color="#171B32"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF8F0"/><stop offset="1" stop-color="#FCE9DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#bg)"/>
+  <circle cx="220" cy="136" r="155" fill="#F59E0B" opacity=".09"/>
+  <circle cx="1003" cy="573" r="220" fill="#FB7185" opacity=".1"/>
+  <rect x="180" y="75" width="840" height="570" rx="22" fill="url(#paper)"/>
+  <path d="M180 97c0-12.15 9.85-22 22-22h796c12.15 0 22 9.85 22 22v48H180V97Z" fill="#fffaf5"/>
+  <circle cx="210" cy="109" r="7" fill="#FDA4AF"/><circle cx="234" cy="109" r="7" fill="#FCD34D"/><circle cx="258" cy="109" r="7" fill="#86EFAC"/>
+  <rect x="440" y="95" width="320" height="27" rx="13" fill="#F2E8E2"/>
+  <text x="512" y="113" fill="#9A6A64" font-family="Arial,sans-serif" font-size="10">ourlittlecelebration.com</text>
+  <path d="M180 145h840" stroke="#EAD6CA"/>
+  <text x="253" y="178" fill="#8A5E5A" font-family="Georgia,serif" font-size="11" letter-spacing="3">A DAY TO REMEMBER</text>
+  <text x="253" y="215" fill="#4B3038" font-family="Georgia,serif" font-size="20">HOME</text>
+  <text x="344" y="215" fill="#8A5E5A" font-family="Georgia,serif" font-size="13">THE STORY</text>
+  <text x="458" y="215" fill="#8A5E5A" font-family="Georgia,serif" font-size="13">THE DAY</text>
+  <text x="554" y="215" fill="#8A5E5A" font-family="Georgia,serif" font-size="13">VENUE</text>
+  <rect x="253" y="240" width="694" height="1" fill="#E6D1C6"/>
+  <text x="600" y="305" text-anchor="middle" fill="#A86866" font-family="Georgia,serif" font-size="15" font-style="italic">Together with their families</text>
+  <text x="600" y="373" text-anchor="middle" fill="#51353D" font-family="Georgia,serif" font-size="48">Avery &amp; Jordan</text>
+  <path d="M485 402c34-20 66-20 100 0 34-20 66-20 100 0" stroke="#D9958C" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="600" y="440" text-anchor="middle" fill="#8A5E5A" font-family="Georgia,serif" font-size="15" letter-spacing="2">INVITE YOU TO CELEBRATE</text>
+  <rect x="427" y="468" width="346" height="74" rx="12" fill="#fff" opacity=".82"/>
+  <text x="600" y="499" text-anchor="middle" fill="#51353D" font-family="Georgia,serif" font-size="17">Saturday, the twenty-first of June</text>
+  <text x="600" y="524" text-anchor="middle" fill="#A86866" font-family="Arial,sans-serif" font-size="12">CEREMONY AT HALF PAST FOUR</text>
+  <rect x="511" y="570" width="178" height="40" rx="20" fill="#A86866"/>
+  <text x="600" y="595" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">VIEW DETAILS</text>
+  <path d="M247 297c-35 14-50 47-37 75 13 28 46 32 68 13 22-19 21-55 2-82-9-13-20-15-33-6Z" fill="#F6D8CF" opacity=".72"/>
+  <path d="M951 297c35 14 50 47 37 75-13 28-46 32-68 13-22-19-21-55-2-82 9-13 20-15 33-6Z" fill="#F6D8CF" opacity=".72"/>
+</svg>
